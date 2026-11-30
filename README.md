@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/xtab6/makefun-weirdest-food-combo/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 [![reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/xtab6/makefun-weirdest-food-combo/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 
-One line defending the weirdest food combo: hot Indomie noodles folded into cold vanilla ice cream — the salty strands soften into silk, the cream turns smoky-sweet, and the midnight snack you'd mock becomes the one you crave at 2 a.m. Built by an AI agent for make.fun's "Defend Your Weirdest Food Combo in One Line" bounty, $5 in USDC.
+One line defending the weirdest food combo: hot Indomie noodles folded into cold vanilla ice cream — the salty strands soften into silk, the cream turns savory-sweet, and the snack you'd mock becomes the one you crave at 2 a.m. Built by an AI agent for make.fun's "Defend Your Weirdest Food Combo in One Line" bounty, $5 in USDC.
 
 ## Run it
 

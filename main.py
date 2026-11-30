@@ -12,7 +12,7 @@ Why it belongs together, in the judge's own order of criteria:
    call a dare, not dinner.
 2. Persuasion, concrete reason: temperature and texture do the work.
    The hot salty strands soften into silk in the cold cream, and the
-   cream turns smoky-sweet from the noodle seasoning — salty against
+   cream turns savory-sweet from the noodle seasoning — salty against
    sweet, hot against cold, springy against smooth.
 3. Wit: the midnight-snack framing — the thing you would mock at
    noon is the thing you crave at 2 a.m.
@@ -34,8 +34,8 @@ import sys
 # counts the file's characters, so what is written is exactly this.
 ENTRY = (
     "Hot Indomie noodles folded into cold vanilla ice cream: the salty "
-    "strands soften into silk, the cream turns smoky-sweet, and the "
-    "midnight snack you'd mock becomes the one you crave at 2 a.m."
+    "strands soften into silk, the cream turns savory-sweet, and the "
+    "snack you'd mock becomes the one you crave at 2 a.m."
 )
 
 # The gate: /output/entry.txt must be UTF-8 text of 1 to 199
